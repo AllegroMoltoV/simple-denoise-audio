@@ -13,7 +13,8 @@ fetch() {
   curl -fsSL -o "${zip}" "${url}"
   echo "${sha256}  ${zip}" | sha256sum --check --strict
   mkdir -p "${dest}/${name}"
-  unzip -q "${zip}" -d "${dest}/${name}"
+  # Git for Windows does not ship unzip, so the Windows runner has none. CMake reads zip archives on every runner.
+  (cd "${dest}/${name}" && cmake -E tar xf "../${name}.zip")
 }
 
 pluginval_base=https://github.com/Tracktion/pluginval/releases/download/v2.0.0-beta3

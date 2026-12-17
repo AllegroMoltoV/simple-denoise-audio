@@ -1,8 +1,12 @@
 # Simple Denoise
 
+[![a11v lab](https://a11v.dev/badge.svg)](https://a11v.dev/simple-denoise-audio)
+
 DAW 向けのノイズ低減のオーディオプラグインです。声の録音や配信のマイクの音から、エアコン・ファン・環境音のような背景のノイズを減らします。Windows x64 と Linux x86_64 向けに、VST® 3 と CLAP の形式で配布します。日本語の表示名はシンプルデノイズです。
 
 A noise reduction plugin for voice recordings and streaming, in VST® 3 and CLAP formats for Windows x64 and Linux x86_64.
+
+[音のプラグイン倉庫くん](https://audio-soko-kun.a11v.dev/plugins/allegromoltov/simple-denoise-audio) にも掲載しています。 / Also listed on [Audio Plugin Soko-kun](https://audio-soko-kun.a11v.dev/plugins/allegromoltov/simple-denoise-audio?lang=en).
 
 ## 機能
 
@@ -96,3 +100,11 @@ The source code, workflow, documentation, and logo of this plugin were written w
 ### 1.0.0
 
 - 最初の版です。
+
+---
+
+<img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-light.svg#gh-light-mode-only" alt="a11v lab" width="120"><img src="https://raw.githubusercontent.com/AllegroMoltoV/a11v-dev/main/site/assets/logo-on-dark.svg#gh-dark-mode-only" alt="a11v lab" width="120">
+
+by [a11v lab](https://a11v.dev/simple-denoise-audio).
+
+a11v lab のロゴは、このリポジトリのライセンスの対象外です。 / The a11v lab logo is not covered by this repository's license.
