@@ -1,4 +1,7 @@
 {
   "name": "シンプルデノイズ / Simple Denoise",
-  "category": "effect"
+  "category": "effect",
+  "paidFeatures": false,
+  "paidServices": [],
+  "restrictedAssets": false
 }
